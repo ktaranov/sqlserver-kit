@@ -592,6 +592,7 @@ BIML Bloggers
  - [Tools for Generating Mock Data](https://stackoverflow.com/q/591892)
  - https://mockaroo.com
  - https://anonymize.strd.co/
+ - [DataSimula](https://datasimula.com/) - Browser-based synthetic test data generator (supports SQL DDL in Fixture Studio, deterministic seeds, relational tables, and CSV/JSON/SQL exports locally)
 
 **[⬆ back to top](#table-of-contents)**
 
