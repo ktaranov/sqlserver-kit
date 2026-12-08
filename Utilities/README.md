@@ -1,5 +1,5 @@
 # Microsoft SQL Server Utilities and Tools
-Useful free and paid Microsoft SQL Server utilities and tools - complete list of **395** SQL Server Utilities
+Useful free and paid Microsoft SQL Server utilities and tools - complete list of **396** SQL Server Utilities
 
 Utility types (main purpose), in braces `{}` current counts:
 - **[B]**: Backup solutions {17}
@@ -14,7 +14,7 @@ Utility types (main purpose), in braces `{}` current counts:
 - **[J]**: Job managers {4}
 - **[M]**: Monitoring and alerting Tools {28}
 - **[MG]**: Migration tool {31}
-- **[MS]**: Management Studio (alternative for SSMS) {33}
+- **[MS]**: Management Studio (alternative for SSMS) {34}
 - **[REC]**: Recovery tools {13}
 - **[S]**: Search tools {7}
 - **[SEC]**: Security tools {7}
@@ -424,6 +424,7 @@ Utility types (main purpose), in braces `{}` current counts:
 | [Babelfish for Aurora PostgreSQL](#babelfish)                    | No                            | Online    | [?]      | [Babelfish for Aurora PostgreSQL]                  | 2020-12-01 | Amazon                   | [Apache]  | Open Source    |  No   |
 | [DBA Dash](#dbadash)                                             | No                            | No        | [M]      | [DBA Dash]                                         | -          | Trimble                  | [MIT]     | Open Source    |  No   |
 | [SQLWATCH](#sqlwatch)                                             | No                            | No        | [M]      | [SQLWATCH]                                         | -          | Marcin Gminski                  | [MIT]     | Open Source    |  No   |
+| [Seqora](#seqora)                                                | MySQL,PostgreSQL,Other        | Linux,Mac | [MS]     | [Seqora]                                           | 2026-12-05 | Ayushman Gupta           |           | Yes            | $99/yr |
 
 <a id="ssms"></a>
 ## SSMS
@@ -6245,6 +6246,21 @@ SQLWATCH is an Open Source (MIT License) Real-Time monitoring solution for SQL S
 - Central Repository
 - Infinite scalability. SQLWATCH can collect data locally on the local SQL Server or into a central repository.
 
+<a id="seqora"></a>
+## Seqora
+Download page: [Seqora]<br/>
+Release date: 2026-12-05<br/>
+Support Version: 2016 and later/Azure SQL Database<br/>
+Author: Ayushman Gupta<br/>
+Free version: Yes<br/>
+Price: $99 per year (Pro)
+
+Desktop database client for SQL Server, PostgreSQL, MySQL, MariaDB and SQLite on Windows, macOS and Linux. Closed source; the Free plan has no time limit.
+
+- Connections open read-only; grid edits and risky SQL are shown as SQL for review before they run
+- Writes made from the app can be reverted (24 hours on Free, 30 days on Pro)
+- Pro: schema design, schema compare, history and drift
+
 [SSMS]:https://docs.microsoft.com/sql/ssms/download-sql-server-management-studio-ssms
 [Azure Data Studio]:https://github.com/Microsoft/azuredatastudio
 [bcp Utility]:https://docs.microsoft.com/sql/tools/bcp-utility
@@ -6644,6 +6660,7 @@ SQLWATCH is an Open Source (MIT License) Real-Time monitoring solution for SQL S
 [Babelfish for Aurora PostgreSQL]:https://aws.amazon.com/rds/aurora/babelfish/
 [DBA Dash]:https://github.com/trimble-oss/dba-dash
 [SQLWATCH]:https://sqlwatch.io
+[Seqora]:https://seqora.dev/
 
 [LGPL-3.0]:http://www.gnu.org/licenses/lgpl-3.0.txt
 [MIT]:https://opensource.org/licenses/MIT
