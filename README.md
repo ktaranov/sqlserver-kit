@@ -344,6 +344,7 @@ Useful links, scripts, tools and best practice for Microsoft SQL Server Database
     - [SQLCover - TSQL code coverage tool for SQL Server 2008+](https://github.com/GoEddie/SQLCover) (by Ed Elliott) (Github)
     - [tSQLt - testing framework for Microsoft SQL Server](https://github.com/tSQLt-org/tSQLt) (Github)
     - [SQLCop - tSQLt tests to highlight potential problems in your database](https://github.com/red-gate/SQLCop) (Red Gate)
+    - [sprocguard - characterization tests for stored procedures: capture what a procedure returns and changes, then verify a refactor (or an AI agent) did not change it; exports tSQLt tests](https://github.com/JheysonJhordyHuarauyaRiquelme/sprocguard) (by Jheyson Huarauya Riquelme) (Github)
     - [T-SQL SimMetrics string matching algorithms](https://github.com/GuerrillaAnalytics/similarity) (Github)
     - [Azure Blob Storage Backup](https://github.com/bornsql/azureblobstoragesync) (by Randolph West) (Github)
     - [StackExchange.DataExplorer - free tool for executing SQL queries against Stack Exchange databases](https://github.com/StackExchange/StackExchange.DataExplorer) (Github)
