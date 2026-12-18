@@ -1,5 +1,5 @@
 # Microsoft SQL Server Utilities and Tools
-Useful free and paid Microsoft SQL Server utilities and tools - complete list of **395** SQL Server Utilities
+Useful free and paid Microsoft SQL Server utilities and tools - complete list of **399** SQL Server Utilities
 
 Utility types (main purpose), in braces `{}` current counts:
 - **[B]**: Backup solutions {17}
@@ -15,13 +15,13 @@ Utility types (main purpose), in braces `{}` current counts:
 - **[M]**: Monitoring and alerting Tools {28}
 - **[MG]**: Migration tool {31}
 - **[MS]**: Management Studio (alternative for SSMS) {33}
-- **[REC]**: Recovery tools {13}
+- **[REC]**: Recovery tools {16}
 - **[S]**: Search tools {7}
 - **[SEC]**: Security tools {7}
 - **[SC]**: Structure compare {21}
 - **[ST]**: Statistics utilities {3}
 - **[T]**: Testing tools {7}
-- **[?]**: Not yet classified {156}
+- **[?]**: Not yet classified {157}
 
 | Name/Description                                                 | Cross Database                | Platform  | Type     | Official/Download page                             | Release    | Author                  | License    | Free version   | Price |
 |------------------------------------------------------------------|-------------------------------|-----------|----------|----------------------------------------------------|------------|-------------------------|------------|----------------|------:|
@@ -424,6 +424,10 @@ Utility types (main purpose), in braces `{}` current counts:
 | [Babelfish for Aurora PostgreSQL](#babelfish)                    | No                            | Online    | [?]      | [Babelfish for Aurora PostgreSQL]                  | 2020-12-01 | Amazon                   | [Apache]  | Open Source    |  No   |
 | [DBA Dash](#dbadash)                                             | No                            | No        | [M]      | [DBA Dash]                                         | -          | Trimble                  | [MIT]     | Open Source    |  No   |
 | [SQLWATCH](#sqlwatch)                                             | No                            | No        | [M]      | [SQLWATCH]                                         | -          | Marcin Gminski                  | [MIT]     | Open Source    |  No   |
+| [DBAOptimizer SQL Database Corruption Check](#dbaoptimizer-corruption-check) | No                            | Online    | [REC]    | [DBAOptimizer SQL Database Corruption Check]       | 2026-12-18 | DBAOptimizer            | Freeware   | Yes            |  No   |
+| [DBAOptimizer SQL BAK File Viewer](#dbaoptimizer-bak-viewer)     | No                            | Online    | [REC]    | [DBAOptimizer SQL BAK File Viewer]                 | 2026-12-18 | DBAOptimizer            | Freeware   | Yes            |  No   |
+| [DBAOptimizer DBCC CHECKDB Results Reader](#dbaoptimizer-checkdb-reader) | No                            | Online    | [REC]    | [DBAOptimizer DBCC CHECKDB Results Reader]         | 2026-12-18 | DBAOptimizer            | Freeware   | Yes            |  No   |
+| [DBAOptimizer SQL Server Error Lookup](#dbaoptimizer-error-lookup) | No                            | Online    | [?]      | [DBAOptimizer SQL Server Error Lookup]             | 2026-12-18 | DBAOptimizer            | Freeware   | Yes            |  No   |
 
 <a id="ssms"></a>
 ## SSMS
@@ -6245,6 +6249,50 @@ SQLWATCH is an Open Source (MIT License) Real-Time monitoring solution for SQL S
 - Central Repository
 - Infinite scalability. SQLWATCH can collect data locally on the local SQL Server or into a central repository.
 
+<a id="dbaoptimizer-corruption-check"></a>
+## DBAOptimizer SQL Database Corruption Check
+Download page: [DBAOptimizer SQL Database Corruption Check]<br/>
+Release date: 2026-12-18<br/>
+Support Version: -<br/>
+Author: DBAOptimizer<br/>
+Free version: Yes<br/>
+Price: No
+
+Free browser-based check for a damaged or ransomware-encrypted MDF, NDF or BAK file. The file is read locally in the browser and is never uploaded. It reports the SQL Server version, the damaged or encrypted areas, and an estimate of how much of the data can still be recovered, before any repair is attempted.
+
+<a id="dbaoptimizer-bak-viewer"></a>
+## DBAOptimizer SQL BAK File Viewer
+Download page: [DBAOptimizer SQL BAK File Viewer]<br/>
+Release date: 2026-12-18<br/>
+Support Version: -<br/>
+Author: DBAOptimizer<br/>
+Free version: Yes<br/>
+Price: No
+
+Free online viewer that reads a BAK, MDF or NDF file without SQL Server and without uploading it. It shows the backup or database header, the SQL Server version, the list of tables with row counts, and whether the file can be restored on a given SQL Server version, with the matching RESTORE command.
+
+<a id="dbaoptimizer-checkdb-reader"></a>
+## DBAOptimizer DBCC CHECKDB Results Reader
+Download page: [DBAOptimizer DBCC CHECKDB Results Reader]<br/>
+Release date: 2026-12-18<br/>
+Support Version: -<br/>
+Author: DBAOptimizer<br/>
+Free version: Yes<br/>
+Price: No
+
+Paste the output of DBCC CHECKDB and get a plain summary: which tables and indexes have consistency errors, whether they can be fixed without data loss, and the safe next step. Runs in the browser; nothing is sent.
+
+<a id="dbaoptimizer-error-lookup"></a>
+## DBAOptimizer SQL Server Error Lookup
+Download page: [DBAOptimizer SQL Server Error Lookup]<br/>
+Release date: 2026-12-18<br/>
+Support Version: -<br/>
+Author: DBAOptimizer<br/>
+Free version: Yes<br/>
+Price: No
+
+Free searchable reference of 48 SQL Server errors and database states (823, 824, 3417, 3241, 3013, 18456, SUSPECT, RECOVERY PENDING and more). Each entry gives the official message, the first safe step, what not to do, and a link to the Microsoft documentation.
+
 [SSMS]:https://docs.microsoft.com/sql/ssms/download-sql-server-management-studio-ssms
 [Azure Data Studio]:https://github.com/Microsoft/azuredatastudio
 [bcp Utility]:https://docs.microsoft.com/sql/tools/bcp-utility
@@ -6644,6 +6692,10 @@ SQLWATCH is an Open Source (MIT License) Real-Time monitoring solution for SQL S
 [Babelfish for Aurora PostgreSQL]:https://aws.amazon.com/rds/aurora/babelfish/
 [DBA Dash]:https://github.com/trimble-oss/dba-dash
 [SQLWATCH]:https://sqlwatch.io
+[DBAOptimizer SQL Database Corruption Check]:https://dbaoptimizer.com/sql-database-corruption-check/
+[DBAOptimizer SQL BAK File Viewer]:https://dbaoptimizer.com/sql-server-bak-file-checker/
+[DBAOptimizer DBCC CHECKDB Results Reader]:https://dbaoptimizer.com/dbcc-checkdb-results/
+[DBAOptimizer SQL Server Error Lookup]:https://dbaoptimizer.com/sql-server-error-lookup/
 
 [LGPL-3.0]:http://www.gnu.org/licenses/lgpl-3.0.txt
 [MIT]:https://opensource.org/licenses/MIT
