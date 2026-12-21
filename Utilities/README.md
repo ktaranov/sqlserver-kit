@@ -424,6 +424,7 @@ Utility types (main purpose), in braces `{}` current counts:
 | [Babelfish for Aurora PostgreSQL](#babelfish)                    | No                            | Online    | [?]      | [Babelfish for Aurora PostgreSQL]                  | 2020-12-01 | Amazon                   | [Apache]  | Open Source    |  No   |
 | [DBA Dash](#dbadash)                                             | No                            | No        | [M]      | [DBA Dash]                                         | -          | Trimble                  | [MIT]     | Open Source    |  No   |
 | [SQLWATCH](#sqlwatch)                                             | No                            | No        | [M]      | [SQLWATCH]                                         | -          | Marcin Gminski                  | [MIT]     | Open Source    |  No   |
+| [GlassSQL](#glasssql)                                            | No                            | No        | [M]      | [GlassSQL]                                         | 2026-12-18 | GlassSQL                |            | 30-day trial   |  $499 |
 
 <a id="ssms"></a>
 ## SSMS
@@ -6245,6 +6246,24 @@ SQLWATCH is an Open Source (MIT License) Real-Time monitoring solution for SQL S
 - Central Repository
 - Infinite scalability. SQLWATCH can collect data locally on the local SQL Server or into a central repository.
 
+
+## GlassSQL
+<a id="glasssql"></a>
+Download page: [GlassSQL]<br/>
+Release date: 2026-12-18<br/>
+Support Version: 2008-2025<br/>
+Author: GlassSQL<br/>
+Free version: 30-day trial<br/>
+Price: $499
+
+GlassSQL is a real-time SQL Server performance monitor for Windows. Connect to a server and the Overview is live within seconds.
+- Waits by cause, CPU, memory and I/O on one screen
+- Who is blocking whom: the head blocker with its SQL text, and long-open transactions
+- The most expensive queries with their execution plans
+- Wait history, error log, Agent jobs and database file I/O
+- One small installer, no monitoring server to set up
+- One-time purchase: perpetual license with 12 months of updates
+
 [SSMS]:https://docs.microsoft.com/sql/ssms/download-sql-server-management-studio-ssms
 [Azure Data Studio]:https://github.com/Microsoft/azuredatastudio
 [bcp Utility]:https://docs.microsoft.com/sql/tools/bcp-utility
@@ -6644,6 +6663,7 @@ SQLWATCH is an Open Source (MIT License) Real-Time monitoring solution for SQL S
 [Babelfish for Aurora PostgreSQL]:https://aws.amazon.com/rds/aurora/babelfish/
 [DBA Dash]:https://github.com/trimble-oss/dba-dash
 [SQLWATCH]:https://sqlwatch.io
+[GlassSQL]:https://glasssql.com/
 
 [LGPL-3.0]:http://www.gnu.org/licenses/lgpl-3.0.txt
 [MIT]:https://opensource.org/licenses/MIT
