@@ -289,7 +289,7 @@ Utility types (main purpose), in braces `{}` current counts:
 | [Navicat for SQL Server](#navicat-for-sql-server)                | No                            | Mac       | [MS]     | [Navicat for SQL Server]                           | 2017-06-14 | PremiumSoft             |            | No             |  $699 |
 | [Navicat Premium](#navicat-premium)                              | Oracle,MySQL,PostgreSQL,Other | Mac       | [MS]     | [Navicat Premium]                                  | 2017-06-14 | PremiumSoft             |            | No             | $1299 |
 | [DbVisualizer](#dbvisualizer)                                    | Oracle,MySQL,PostgreSQL,Other | Linux,Mac | [MS],[DA]| [DbVisualizer]                                     | 2017-08-22 | DbVis Software AB.      |            | Yes            |  $197 |
-| [DbSchema](#dbschema)                                            | Oracle,MySQL,PostgreSQL,Other | Linux,Mac | [DA]     | [DbSchema]                                         | 2017-06-19 | Wise Coders Solutions   |            | Yes            |  $127 |
+| [DbSchema](#dbschema)                                            | Oracle,MySQL,PostgreSQL,Other | Linux,Mac | [DA]     | [DbSchema]                                         | 2026-12-17 | Wise Coders GmbH        |            | Yes            |  $196 |
 | [DBGhost](#dbghost)                                              | No                            | No        | [?]      | [DBGhost]                                          | 2017-01-31 | Innovartis Ltd          |            | No             |  £430 |
 | [SQLAutomate](#sqlautomate)                                      | Oracle,MySQL,Other            | No        | [?]      | [SQLAutomate]                                      | 2017-06-19 | OnLine ToolWorks        |            | No             |   $99 |
 | [BimlExpress](#bimlexpress)                                      | No                            | No        | [?]      | [BimlExpress]                                      | ?          | Varigence               |            | No             | No    |
@@ -4150,11 +4150,11 @@ It is the perfect solution since the same tool can be used on all major operatin
 <a id="dbschema"></a>
 ## DbSchema
 Download page: [DbSchema]<br/>
-Release date: 2017-06-19<br/>
+Release date: 2026-12-17<br/>
 Support Version: 2008-2017/Azure/Amazon<br/>
-Author: Wise Coders Solutions<br/>
-Free version: No<br/>
-Price: $127
+Author: Wise Coders GmbH<br/>
+Free version: Yes<br/>
+Price: $196
 
  - DbSchema is a diagram-oriented database designer with integrated data and query tools
  - DbSchema is build for large diagrams and schemes. No database experience required - the tool is visual.
@@ -6498,7 +6498,7 @@ SQLWATCH is an Open Source (MIT License) Real-Time monitoring solution for SQL S
 [Navicat for SQL Server]:https://www.navicat.com/en/products/navicat-for-sqlserver
 [Navicat Premium]:https://www.navicat.com/en/products/navicat-premium
 [DbVisualizer]:http://www.dbvis.com/
-[DbSchema]:http://www.dbschema.com
+[DbSchema]:https://dbschema.com
 [DBGhost]:http://www.dbghost.com
 [SQLAutomate]:http://www.sqlautomate.com
 [BimlExpress]:https://www.varigence.com/BimlExpress
