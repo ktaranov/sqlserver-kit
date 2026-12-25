@@ -1,5 +1,5 @@
 # Microsoft SQL Server Utilities and Tools
-Useful free and paid Microsoft SQL Server utilities and tools - complete list of **395** SQL Server Utilities
+Useful free and paid Microsoft SQL Server utilities and tools - complete list of **396** SQL Server Utilities
 
 Utility types (main purpose), in braces `{}` current counts:
 - **[B]**: Backup solutions {17}
@@ -21,7 +21,7 @@ Utility types (main purpose), in braces `{}` current counts:
 - **[SC]**: Structure compare {21}
 - **[ST]**: Statistics utilities {3}
 - **[T]**: Testing tools {7}
-- **[?]**: Not yet classified {156}
+- **[?]**: Not yet classified {157}
 
 | Name/Description                                                 | Cross Database                | Platform  | Type     | Official/Download page                             | Release    | Author                  | License    | Free version   | Price |
 |------------------------------------------------------------------|-------------------------------|-----------|----------|----------------------------------------------------|------------|-------------------------|------------|----------------|------:|
@@ -260,6 +260,7 @@ Utility types (main purpose), in braces `{}` current counts:
 | [MS Kerberos Configuration Manager](#mkcm)                       | No                            | No        | [?]      | [MS Kerberos Configuration Manager]                | 2017-01-31 | Microsoft               |            | Yes            | No    |
 | [Spotlight](#spotlight)                                          | No                            | No        | [M]      | [Spotlight]                                        | ?          | Quest Software          |            | Yes            | ?     |
 | [DBConvert Studio](#dbconvert-studio)                            | Oracle,MySQL,PostgreSQL,Other | No        | [MG]     | [DBConvert Studio]                                 | 2020-05-11 | Slotix                  |            | No             |  $499 |
+| [DBConvert MDF and BAK Viewer](#dbconvert-mdf-viewer)            | No                            | Online    | [?]      | [DBConvert MDF and BAK Viewer]                     | 2026-12-25 | Slotix                  |            | Yes            | No    |
 | [DbDefence](#dbdefence)                                          | No                            | No        | [?]      | [DbDefence]                                        | 2017-03-01 | ActiveCrypt Software    |            | Yes            |  $698 |
 | [SQL Server Migration Assistant for MySQL](#ssma-mysql)          | MySQL                         | No        | [MG]     | [SQL Server Migration Assistant for MySQL]         | 2017-02-17 | Microsoft               |            | Yes            | No    |
 | [sqlcmd for Mac and Linux](#sqlcmd)                              | No                            | Linux,Mac | [?]      | [sqlcmd for Mac and Linux]                         | 2017-01-26 | Soheil Rashidi          |            | Open Source    | No    |
@@ -3733,6 +3734,22 @@ The following scenarios are available:
  - Data distribution (data flows from one source database to multiple destinations)
 
 
+## DBConvert MDF and BAK Viewer
+<a id="dbconvert-mdf-viewer"></a>
+Download page: [DBConvert MDF and BAK Viewer]<br/>
+Release date: 2026-12-25<br/>
+Support Version: .mdf 2005-2025, .bak 2008 R2 and later<br/>
+Author: Slotix<br/>
+Free version: Yes<br/>
+Price: No
+
+A browser page that opens an `.mdf` database or a `.bak` backup without SQL Server.
+The files are not uploaded.
+ - Browse tables and see foreign keys on a diagram
+ - Run read-only SQL
+ - Export results as CSV, JSON or Parquet
+
+
 ## DbDefence
 <a id="dbdefence"></a>
 Download page: [DbDefence]<br/>
@@ -6468,6 +6485,7 @@ SQLWATCH is an Open Source (MIT License) Real-Time monitoring solution for SQL S
 [MS Kerberos Configuration Manager]:https://www.microsoft.com/en-us/download/details.aspx?id=39046
 [Spotlight]:https://www.spotlightessentials.com/home/Console
 [DBConvert Studio]:https://dbconvert.com/dbconvert-studio
+[DBConvert MDF and BAK Viewer]:https://streams.dbconvert.com/mdf-viewer
 [DbDefence]:https://www.database-encryption.com
 [Uptime Infrastructure Monitor]:https://www.idera.com/it-infrastructure-management-and-monitoring
 [SQL Server Migration Assistant for MySQL]:https://msdn.microsoft.com/en-us/library/hh313109%28v=sql.110%29.aspx?f=255&MSPPError=-2147217396
