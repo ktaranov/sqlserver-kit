@@ -45,6 +45,7 @@ Complete list of useful and must have add-ins for SQL Server Management Studio -
 | [SQL Shades dark mode](#sql-shades)                   | [SQL Shades]                  | 2022-08-03   | 2018-2022            | Wrism Innovations    | Yes          | No    |
 | [Axial SQL Tools](#axial-sql-tools)                   | [Axial SQL Tools]             | 2025-01-26   | 2022-2025            | Alex Bochkov         | Yes          | No    |
 | [SqlPulse](#sqlpulse)                                 | [SqlPulse]                    | 2026-04-03   | 2018-2022            | István Safár         | Yes          | Pro avail. |
+| [SQL Sage for SSMS](#sql-sage-for-ssms)               | [SQL Sage for SSMS]           | 2026-12-11   | SSMS 22              | LumaSoft             | Yes          |   $39 |
 
 
 <a id="ssmsboost"></a>
@@ -771,6 +772,31 @@ Main Features:
 - **Transaction open alert**
 - **And even more**
 
+<a id="sql-sage-for-ssms"></a>
+## SQL Sage for SSMS
+Download page: [SQL Sage for SSMS]<br/>
+Release date: 2026-12-11<br/>
+Support Version: SSMS 22 only (Windows, x64 and Arm64)<br/>
+Developer: LumaSoft (LUMA sp. z o.o.)<br/>
+Free version: Yes<br/>
+Price: from $39 one-time or $29 per year (1 seat), AI usage not included
+
+SQL Sage for SSMS is a closed-source extension for SQL Server Management Studio 22 with free editor and DBA tools and a paid AI assistant.
+All features work for 30 days. After that the free tools keep working, and the features listed under "With a licence" need one.
+
+Free tools, with no AI calls:
+ - Query history, including tabs closed without saving
+ - Blocking chain with idle sessions that hold a transaction open
+ - Warning before F5 runs a DELETE or UPDATE without WHERE
+ - Related tables with the ON clause after JOIN
+ - Search for objects, columns and text in definitions across the databases on the server
+ - Read-only health check of the current database
+
+With a licence:
+ - AI chat and explain, fix, optimize and document actions, on your own Claude or ChatGPT account or Anthropic API key
+ - List of dependent objects before an ALTER or DROP (static analysis, no dynamic or cross-database SQL)
+ - Check that a rewritten query returns the same rows on the current data
+
 
 [SSMSBoost]:http://www.ssmsboost.com/
 [SQL Refactor Studio]: https://sqlrefactorstudio.com/
@@ -820,3 +846,4 @@ Main Features:
 [SQL Shades]:https://www.sqlshades.com/
 [Axial SQL Tools]:(https://github.com/Axial-SQL/AxialSqlTools)
 [SqlPulse]:https://github.com/IstvanSafar/SqlPulse
+[SQL Sage for SSMS]:https://sqlsage.lumasoft.org/
