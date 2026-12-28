@@ -434,6 +434,7 @@ Useful links, scripts, tools and best practice for Microsoft SQL Server Database
     - [Azure_Synapse_Toolbox - Repository of tools/queries for managing and monitoring Azure Synapse](https://github.com/microsoft/Azure_Synapse_Toolbox) (by Microsoft)
     - [Culprit SQL Studio - desktop app, CLI and MCP server that turns Query Store, the plan cache and DMVs into ranked findings with fixes: slow queries, plan regressions, missing indexes, blocking and deadlocks](https://github.com/cristipufu/culprit-sql-studio)
     - [sql-server-health-check - read-only T-SQL health check (backups, CHECKDB age, security counts, configuration, top waits, index counts, tempdb, Agent failures, end of support) that collects metadata only, never table data](https://github.com/evanbarke/sql-server-health-check) (by Evan Barke)
+    - [sql-healthcheck-kit - one command runs 84 read-only checks from a Linux, macOS or WSL client, installs nothing on the server and writes an HTML and Markdown report with a plain-language fix for each finding](https://github.com/SmokinTokens/sql-healthcheck-kit) (by Smokin' Tokens)
  - Other
     - [SQL# SQLCLR functions](https://sqlsharp.com/) (by Sql Quantum Lift)
     - [SQL Server Latch Classes Library](https://www.sqlskills.com/help/latches/) (by Paul S. Randal)
