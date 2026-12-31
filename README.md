@@ -579,6 +579,7 @@ BIML Bloggers
  - http://www.devart.com/dbforge/sql/sqlcomplete/
  - http://www.apexsql.com/sql_tools_refactor.aspx
  - http://stackoverflow.com/questions/401928/sql-formatter-for-sql-management-studio
+ - [T-SQL trigger and stored procedure checker - paste a trigger or stored procedure and see which lines could skip rows, block saves or change a whole table, with the fix. Runs in the browser, nothing is uploaded](https://tekautomations.com/tsql-checker/?utm_source=sqlserverkit) (by TekAutomations)
 
 **[⬆ back to top](#table-of-contents)**
 
