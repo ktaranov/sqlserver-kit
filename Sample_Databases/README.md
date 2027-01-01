@@ -72,6 +72,7 @@ Some databases you can download from this repository: https://rebrand.ly/sample-
  - [Stackexchange Source files - xml files](https://archive.org/download/stackexchange)
  - [Git repo for SQL Server Reporting Services samples and community projects](https://github.com/Microsoft/Reporting-Services)
  - [SQLSkills sample databases](https://www.sqlskills.com/sql-server-resources/sql-server-demos/) (also include SAMPLE CORRUPT DATABASES)
+ - Damaged sample databases for practice (SQL Server 2019, 2022, 2025): [SQL Server Damage Lab](https://github.com/DBAOptimizer/sql-server-sample-corrupt-databases)
  - [SQLIndexWorkbook Sample Database](http://www.littlekendra.com/downloads/get-the-sqlindexworkbook-database/) (by Little Kendra)
  - [Itzik Ben-Gan Sample Databases](http://tsql.solidq.com/books/source_code/) (by Itzik Ben-Gan)
  - [Orders: Open Source Sample Database](https://www.brentozar.com/orders-open-source-sample-database/) (by Brent Ozar)
