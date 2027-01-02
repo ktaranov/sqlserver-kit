@@ -565,6 +565,7 @@ BIML Bloggers
  - [Export-DMVInformation - Export the resuts from Glenn Berry's DMV queries directly to Excel](https://github.com/sanderstad/Export-DMVInformation/) (Github) (by Sander Stad)
  - [Export-QueryToSQLTable - Export one or more query results run against one or more instances/databases to table](https://github.com/SQLJana/Export-QueryToSQLTable) (by Jana Sattainathan) (Github)
  - [PowerBIETL - a developer tool to quickly load a SQL Database using PowerBIDesktop queries](https://www.powershellgallery.com/packages/PowerBIETL/) (by DevScope)
+ - [Check-DatabaseMail - Lists the Database Mail accounts of many SQL Servers and shows which ones stop when Microsoft 365 ends SMTP password sign-in in 2027](https://github.com/YEugster/smtp-to-microsoft-graph/blob/main/tools/Check-DatabaseMail.ps1) (by Yari Eugster) (Github)
 
 **[⬆ back to top](#table-of-contents)**
 
